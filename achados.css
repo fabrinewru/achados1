@@ -1,0 +1,226 @@
+/* Reset Global */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #ffffff;
+    color: #000000;
+}
+
+/* Cabeçalho */
+.main-header {
+    padding: 20px 50px;
+    background-color: #fff;
+}
+
+.header-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Identidade Visual Logo */
+.puc-logo {
+    display: flex;
+    flex-direction: column;
+}
+
+.puc-brand {
+    font-size: 26px;
+    font-weight: 900;
+    color: #820024; /* Tom vinho grená */
+    letter-spacing: -1px;
+}
+
+.puc-sub {
+    font-size: 9px;
+    font-weight: bold;
+    color: #555;
+    letter-spacing: 1px;
+}
+
+.header-title {
+    color: #820024;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.top-bar-line {
+    height: 12px;
+    background-color: #820024;
+    width: 100%;
+}
+
+/* Layout Central */
+.main-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 30px 20px;
+}
+
+/* Alinhamento da Barra de Pesquisa e Ícones Laterais */
+.search-section {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    width: 100%;
+    margin-bottom: 40px;
+}
+
+.search-wrapper {
+    position: relative;
+    flex: 1;
+}
+
+#searchInput {
+    width: 100%;
+    padding: 10px 45px 10px 20px;
+    font-size: 16px;
+    border: 3px solid #000000;
+    border-radius: 25px;
+    outline: none;
+}
+
+.search-icon {
+    position: absolute;
+    right: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 18px;
+    color: #000;
+    pointer-events: none;
+}
+
+/* Ícones ao lado da barra (Filtro e Ordenação) */
+.action-icons {
+    display: flex;
+    gap: 10px;
+}
+
+.action-btn {
+    background: none;
+    border: none;
+    font-size: 22px;
+    cursor: pointer;
+    color: #000;
+    padding: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform 0.1s;
+}
+
+.action-btn:hover {
+    transform: scale(1.1);
+}
+
+/* Estrutura do Grid (4 colunas perfeitamente alinhadas) */
+.items-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 40px 25px;
+}
+
+/* Card Individual */
+.item-card {
+    display: flex;
+    flex-direction: column;
+}
+
+.item-image {
+    width: 100%;
+    height: 220px;
+    background-color: #f7f7f7;
+    overflow: hidden;
+    margin-bottom: 12px;
+}
+
+.item-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.item-name {
+    font-size: 18px;
+    font-weight: bold;
+    color: #000;
+    margin-bottom: 6px;
+}
+
+.item-info {
+    font-size: 14px;
+    color: #222;
+    line-height: 1.5;
+}
+
+.item-info strong {
+    font-weight: bold;
+}
+
+/* Caixa de Erro Sem Resultados */
+.no-results {
+    text-align: center;
+    font-size: 18px;
+    color: #555;
+    margin: 50px 0;
+}
+
+/* Paginação Redonda */
+.pagination {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    margin-top: 60px;
+}
+
+.page-btn {
+    background-color: #820024;
+    color: white;
+    border: none;
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.page-btn.active {
+    background-color: #820024;
+    box-shadow: 0 0 0 2px #fff, 0 0 0 4px #820024;
+}
+
+.page-btn:hover {
+    background-color: #5f011b;
+}
+
+/* Adaptação para Telas de Tablets ou Celulares */
+@media (max-width: 992px) {
+    .items-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 576px) {
+    .items-grid {
+        grid-template-columns: 1fr;
+    }
+    .search-section {
+        flex-direction: column;
+        align-items: flex-end;
+    }
+    .search-wrapper {
+        width: 100%;
+    }
+}

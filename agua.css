@@ -1,0 +1,181 @@
+/* Reset básico e fontes */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #ffffff;
+    color: #333333;
+}
+
+/* Cabeçalho */
+.main-header {
+    padding: 20px 40px;
+    background-color: #fff;
+}
+
+.header-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Simulação do Logo da PUCPR */
+.puc-logo {
+    display: flex;
+    flex-direction: column;
+}
+
+.puc-brand {
+    font-size: 28px;
+    font-weight: 800;
+    color: #8a0532; /* Tom de vinho da PUCPR */
+    letter-spacing: -1px;
+}
+
+.puc-sub {
+    font-size: 10px;
+    font-weight: bold;
+    color: #666;
+    letter-spacing: 1px;
+}
+
+.header-title {
+    color: #8a0532;
+    font-size: 32px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+/* Linha divisória de cor */
+.top-bar-line {
+    height: 15px;
+    background-color: #8a0532;
+    width: 100%;
+}
+
+/* Layout Principal */
+.main-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 30px 20px;
+}
+
+/* Botão Voltar circular */
+.back-button-container {
+    margin-bottom: 20px;
+}
+
+.btn-back {
+    background-color: #8a0532;
+    color: white;
+    border: none;
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background 0.2s;
+}
+
+.btn-back:hover {
+    background-color: #610323;
+}
+
+/* Grid de duas colunas (Imagens vs Texto) */
+.product-container {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 50px;
+    align-items: start;
+}
+
+/* Galeria de Fotos */
+.image-gallery {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.main-image img {
+    width: 100%;
+    max-height: 450px;
+    object-fit: cover;
+    border-radius: 4px;
+}
+
+.thumbnail-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+.thumb img {
+    width: 100%;
+    height: 140px;
+    object-fit: cover;
+    border-radius: 4px;
+}
+
+/* Detalhes Textuais */
+.item-title {
+    font-size: 42px;
+    font-weight: 600;
+    color: #000;
+    margin-bottom: 30px;
+}
+
+.meta-info {
+    font-size: 18px;
+    line-height: 1.8;
+    margin-bottom: 40px;
+    color: #111;
+}
+
+.meta-info strong {
+    font-weight: 700;
+}
+
+/* Caixa de Descrição */
+.description-title {
+    font-size: 22px;
+    font-weight: 600;
+    color: #000;
+    margin-bottom: 15px;
+}
+
+.description-box {
+    border: 3px solid #666666;
+    border-radius: 25px;
+    min-height: 220px;
+    width: 100%;
+    padding: 20px;
+}
+
+/* Responsividade para telas menores (Celulares) */
+@media (max-width: 768px) {
+    .header-container {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+    
+    .product-container {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+    
+    .item-title {
+        font-size: 32px;
+        margin-bottom: 20px;
+    }
+}

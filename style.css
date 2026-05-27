@@ -1,0 +1,85 @@
+.li1{
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    background-color: rgb(201, 100, 100);
+    gap: 200px;
+    padding: 15px;
+}
+.li2{
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    background-color: rgb(30, 23, 126);
+    gap: 200px;
+    padding: 15px;
+}
+body {
+    margin: 0;
+    background-color: rgba(98, 195, 122, 0.636);
+}
+.bordo{
+    background-color:rgb(225, 79, 79);
+    padding: 10px;
+}
+.banner{
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin: 0px;
+    background-color: rgb(176, 163, 224);
+}
+.h1{
+    color: aqua;
+}
+.cortina{
+    display: flex;
+    align-items: center;
+    gap: 2px;
+}
+.cortina h4, .cortina p{
+    margin: 0;
+}
+.chuveiro{
+    display: flex;
+    align-items: center;
+    gap: 2px;
+}
+.chuveiro h4, .chuveiro p {
+    margin: 0;
+}
+.sabonete{
+    display: flex;
+    align-items: center;
+    gap: 2px;
+}
+.sabonete h4, .sabonete p {
+    margin: 0;
+}
+.carre{
+    display: flex;
+    align-items: center;
+    gap: 2px;
+}
+.carre h4, .carre p{
+    margin: 0;
+}
+.fone{
+    display: flex;
+    align-items: center;
+    gap: 2px;
+}
+.fone h4, .fone p{
+    margin: 0;
+}
+.isque{
+    display: flex;
+    align-items: center;
+    gap: 2px;
+}
+.isque h4, .isque p{
+    margin: 0;
+}
